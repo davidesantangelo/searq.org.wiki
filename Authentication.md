@@ -9,7 +9,7 @@ SearQ API uses OAuth 2.0 token for user authorization and API authentication. Ap
 ## Get a new token
 
 ```bash
-POST /tokens
+POST https://searq.org/api/tokens
 ```
 
 ```json
