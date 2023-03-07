@@ -24,3 +24,22 @@ POST https://searq.org/api/tokens
   }
 }
 ```
+
+## Refresh token
+
+```
+POST /tokens/refresh
+```
+
+```json
+{
+  "data": {
+    "id": "8ec9e342-44e6-4295-bdd4-49800bf8ce59",
+    "type": "token",
+    "attributes": {
+      "key": "x6qRxmHn7GQ8UNQNYrzjGL42AetttcGrfLo5",
+      "expires_at": 1678309829
+    }
+  }
+}
+```
