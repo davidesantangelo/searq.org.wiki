@@ -1,4 +1,4 @@
-## Authentication
+## Introduction
 
 Many operations require authentication or return additional information if you are authenticated. Additionally, you can make more requests per hour when you are authenticated.
 
