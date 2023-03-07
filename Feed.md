@@ -18,7 +18,7 @@ synchronized_at | the datetime of last import.
 ## INDEX
 
 ```
-curl -G -H "Authorization: Token x6qRxmHn7GQ8UNQNYrzjGL42AetttcGrfLo5" https://searq.org/api/feeds.json
+curl -G -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds.json
 ```
 
 ```json
