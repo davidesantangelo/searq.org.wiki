@@ -66,7 +66,7 @@ curl -G -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds.json
 curl -X POST -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds.json -d "url"="{URL}"
 ```
 
-```
+```json
 {
   "data": {
     "id": "ad5e17a6-01d8-4835-be19-da67ae3be206",
