@@ -4,12 +4,10 @@ Many operations require authentication or return additional information if you a
 
 SearQ API uses OAuth 2.0 token for user authorization and API authentication. Applications must be authorized and authenticated before they can fetch data.
 
-## Tokens
-
 ## Get a new token
 
-```bash
-POST https://searq.org/api/tokens
+```
+curl -X POST https://searq.org/api/tokens
 ```
 
 ```json
@@ -28,7 +26,7 @@ POST https://searq.org/api/tokens
 ## Refresh token
 
 ```
-POST /tokens/refresh
+curl -X POST -H "Authorization: Token fs7CBy2gf2Qjb33Jw8cPKxWMh9ikRV6itta6" https://searq.org/api/tokens/refresh
 ```
 
 ```json
