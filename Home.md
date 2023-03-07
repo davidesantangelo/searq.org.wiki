@@ -1,5 +1,3 @@
-## Introduction
-
 API search engine based on RSS feeds
 
 Searq a REST API that allows users to search for and retrieve information from RSS (Really Simple Syndication) feeds. Instead of relying on a traditional web crawling method, it leverages the information contained in RSS feeds to present the most relevant and up-to-date results to the user. The engine works by aggregating information from multiple RSS feeds, indexing the content, and allowing users to search through it using keywords or phrases. 
@@ -16,7 +14,7 @@ To make a request, first find the HTTP method and the path for the operation tha
 
 Prepend the base URL for the GitHub REST API, https://api.github.com, to the path to get the full URL: https://searq.org/api/feeds.
 
-## Getting started using curl
+## CURL
 
 Install curl if it isn't already installed on your machine. To check if curl is installed, execute curl --version in the command line. If the output is information about the version of curl, it is installed. If you get a message similar to command not found: curl, you need to download and install curl. For more information, see [the curl project download page](https://curl.se/download.html).
 
