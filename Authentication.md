@@ -1,5 +1,10 @@
+## Authentication
+
+Many operations require authentication or return additional information if you are authenticated. Additionally, you can make more requests per hour when you are authenticated.
+
 SearQ API uses OAuth 2.0 token for user authorization and API authentication. Applications must be authorized and authenticated before they can fetch data.
 
+## Tokens
 
 ## Get a new token
 
