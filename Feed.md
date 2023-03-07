@@ -17,7 +17,7 @@ synchronized_at | the datetime of last import.
 
 ## List
 
-```
+```sh
 curl -G -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds.json
 ```
 
@@ -46,7 +46,7 @@ curl -G -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds.json
 
 ## Create
 
-```
+```sh
 curl -X POST -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds.json -d "url"="{URL}"
 ```
 
