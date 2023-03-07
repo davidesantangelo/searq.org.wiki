@@ -59,3 +59,34 @@ curl -G -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds.json
    ]
 }
 ```
+
+## CREATE
+
+```
+curl -X POST -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds.json -d "url"="{URL}"
+```
+
+```
+{
+  "data": {
+    "id": "ad5e17a6-01d8-4835-be19-da67ae3be206",
+    "type": "task",
+    "attributes": {
+      "status": "enqueued",
+      "task_type": "feed_store",
+      "enqueued_at": "2023-03-07T21:37:03.522Z",
+      "started_at": null,
+      "finished_at": null,
+      "error_message": null
+    },
+    "relationships": {
+      "feed": {
+        "data": {
+          "id": "753b309f-7c55-47a3-9a55-cce5a834b1e2",
+          "type": "feed"
+        }
+      }
+    }
+  }
+}
+```
