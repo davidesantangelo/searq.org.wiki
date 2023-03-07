@@ -15,7 +15,7 @@ items_count | the number of items.
 language | the language of the feed.
 synchronized_at | the datetime of last import.
 
-## INDEX
+## List
 
 ```
 curl -G -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds.json
@@ -44,7 +44,7 @@ curl -G -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds.json
 }
 ```
 
-## CREATE
+## Create
 
 ```
 curl -X POST -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds.json -d "url"="{URL}"
