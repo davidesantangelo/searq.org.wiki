@@ -132,3 +132,36 @@ curl -X PATCH -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds/{id}
   }
 }
 ```
+
+## Tasks
+
+```sh
+curl -G -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds/{id}/tasks.json
+```
+
+```json
+{
+  "data": [
+    {
+      "id": "f0d8e3cb-3ce8-43a5-a3f9-f37ee4920a91",
+      "type": "task",
+      "attributes": {
+        "status": "succeeded",
+        "task_type": "feed_store",
+        "enqueued_at": "2023-03-08T14:02:34.151Z",
+        "started_at": "2023-03-08T14:02:34.166Z",
+        "finished_at": "2023-03-08T14:02:35.064Z",
+        "error_message": null
+      },
+      "relationships": {
+        "feed": {
+          "data": {
+            "id": "c2f5f8e9-65df-4d90-a0d0-3c6859178086",
+            "type": "feed"
+          }
+        }
+      }
+    }
+  ]
+}
+```
