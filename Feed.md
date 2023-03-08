@@ -54,6 +54,7 @@ curl -G -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds/search.jso
     }
   ]
 }
+```
 
 ## List
 
