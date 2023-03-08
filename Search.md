@@ -9,6 +9,7 @@ At its core, the /search endpoint is a RESTful API endpoint that accepts HTTP GE
 * **sort**: The field to sort the results by. This parameter is optional and can be used to sort the search results based on a specific field, such as relevance or date. The available options for the sort parameter may vary depending on the SearQ database configuration. [default published_at]
 
 * **direction**: The direction in which to sort the results. This parameter is optional and can be used to specify whether the search results should be sorted in ascending or descending order based on the specified sort field.
-* The search results returned by the /search endpoint are in JSON format, providing a flexible and easy-to-parse data structure for integration with other applications. Each result includes a title, a snippet of text containing the search terms, and a URL linking to the original source of the information. [default desc]
+
+The search results returned by the /search endpoint are in JSON format, providing a flexible and easy-to-parse data structure for integration with other applications. Each result includes a title, a snippet of text containing the search terms, and a URL linking to the original source of the information. [default desc]
 
 In summary, the /search endpoint is the core of the SearQ.org API, providing users with a powerful and flexible search experience for finding information within the SearQ database. By accepting a range of parameters and returning results in a structured, standardized format, the endpoint allows users to easily integrate SearQ search functionality into their own applications.
