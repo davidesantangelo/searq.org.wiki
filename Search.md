@@ -16,4 +16,12 @@ At its core, the /search endpoint is a RESTful API endpoint that accepts HTTP GE
 
 The search results returned by the /search endpoint are in JSON format, providing a flexible and easy-to-parse data structure for integration with other applications. Each result includes a title, a snippet of text containing the search terms, and a URL linking to the original source of the information. [default desc]
 
+The /search endpoint of the SearQ.org API supports pagination, which means that the results of a search query are split into separate "pages" or "chunks" of data that can be retrieved individually. This helps to improve the performance and efficiency of the API by limiting the amount of data that needs to be processed and transmitted at any given time.
+
+```sh
+curl -G -H "Authorization: Token {TOKEN}" https://searq.org/api/search.json -d "q={q}&page={page}"
+```
+
+The **page** parameter specifies the page number of the results to return, with each page containing a fixed number of results specified by the limit parameter.
+
 In summary, the /search endpoint is the core of the SearQ.org API, providing users with a powerful and flexible search experience for finding information within the SearQ database. By accepting a range of parameters and returning results in a structured, standardized format, the endpoint allows users to easily integrate SearQ search functionality into their own applications.
