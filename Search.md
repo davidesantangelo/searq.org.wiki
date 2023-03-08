@@ -1,5 +1,9 @@
 The **/search** endpoint is a critical component of the SearQ.org API, as it is the primary means by which users can search for information within the SearQ database. The endpoint is designed to provide a flexible, powerful, and efficient search experience, allowing users to find the information they need quickly and easily.
 
+```sh
+curl -G -H "Authorization: Token {TOKEN}" https://searq.org/api/search.json -d "q={q}"
+```
+
 At its core, the /search endpoint is a RESTful API endpoint that accepts HTTP GET requests. The endpoint takes several parameters that allow users to customize their search query, including:
 
 * **q**: The search query string. This parameter is required and should contain the user's search terms.
