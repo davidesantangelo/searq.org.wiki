@@ -15,6 +15,46 @@ items_count | the number of items.
 language | the language of the feed.
 synchronized_at | the datetime of last import.
 
+## Search
+
+```sh
+curl -G -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds/search.json -d "q={q}"
+```
+
+```json
+{
+  "data": [
+    {
+      "id": "adc84872-567c-4f32-a437-e6d50995ccf6",
+      "type": "feed",
+      "attributes": {
+        "title": "The Guardian",
+        "url": "https://www.theguardian.com/uk/rss",
+        "description": "Latest news, sport, business, comment, analysis and reviews from the Guardian, the world's leading liberal voice",
+        "image": {
+          "url": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png",
+          "link": "https://www.theguardian.com",
+          "title": "The Guardian"
+        },
+        "language": "en-gb",
+        "items_count": 178
+      }
+    },
+    {
+      "id": "a10e25e5-9900-4189-a6a4-b83bdfe59b75",
+      "type": "feed",
+      "attributes": {
+        "title": "SitePoint",
+        "url": "https://www.sitepoint.com/feed/",
+        "description": "Learn CSS | HTML5 | JavaScript | Wordpress | Tutorials-Web Development | Reference | Books and More",
+        "image": null,
+        "language": null,
+        "items_count": 100
+      }
+    },
+  ]
+}
+
 ## List
 
 ```sh
