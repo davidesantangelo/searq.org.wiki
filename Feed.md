@@ -51,7 +51,7 @@ curl -G -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds/search.jso
         "language": null,
         "items_count": 100
       }
-    },
+    }
   ]
 }
 
