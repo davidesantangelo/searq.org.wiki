@@ -74,3 +74,30 @@ curl -X POST -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds.json 
   }
 }
 ```
+
+## Show
+
+```sh
+curl -G -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds/{id}.json
+```
+
+```json
+{
+  "data": {
+    "id": "753b309f-7c55-47a3-9a55-cce5a834b1e2",
+    "type": "feed",
+    "attributes": {
+      "title": "BBC News - Health",
+      "url": "https://www.bbc.com/news/health/rss.xml",
+      "description": "BBC News - Health",
+      "image": {
+        "url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif",
+        "link": "https://www.bbc.co.uk/news/",
+        "title": "BBC News - Health"
+      },
+      "language": "en-gb",
+      "items_count": 33
+    }
+  }
+}
+```
