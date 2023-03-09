@@ -14,7 +14,7 @@ To make a request, first find the HTTP method and the path for the operation tha
 
 Prepend the base URL for the GitHub REST API, https://api.github.com, to the path to get the full URL: https://searq.org/api/feeds.
 
-## CURL
+## HTTP calls
 
 Install curl if it isn't already installed on your machine. To check if curl is installed, execute curl --version in the command line. If the output is information about the version of curl, it is installed. If you get a message similar to command not found: curl, you need to download and install curl. For more information, see [the curl project download page](https://curl.se/download.html).
 
@@ -25,4 +25,14 @@ curl --request GET \
 --url "https://searq.org/api/feeds.json" \
 --header "Accept: application/json" \
 --header "Authorization: Token YOUR-TOKEN"
+```
+
+## Pagination
+
+Requests that return multiple items will be paginated to 20 items by default. You can specify further pages with the ?page parameter. Pagination information is available inside headers. Example:
+
+```sh
+Per-Page: 20
+Link <https://searq.org/api/search?q={q}&page=1>; rel="first", <https://searq.org/api/search?q={q}&page=24>; rel="last"
+Total: 464
 ```
