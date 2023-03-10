@@ -1,4 +1,4 @@
-API search engine based on RSS feeds
+Welcome to the SearQ documentation. Here you'll find everything you need to learn and create with our lightning fast search engine.
 
 Searq is a REST API that allows users to search and retrieve information from RSS (Really Simple Syndication) feeds. Rather than relying on a traditional web crawling method, it uses the information contained in RSS feeds to present the most relevant and up-to-date results to the user. The engine works by aggregating information from multiple RSS feeds, indexing the content and allowing users to search using keywords or phrases.
 
