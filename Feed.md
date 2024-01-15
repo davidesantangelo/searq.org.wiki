@@ -18,7 +18,7 @@ synchronized_at | the datetime of last import.
 ## Search
 
 ```sh
-curl -G -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds/search.json -d "q={q}"
+curl -G -H "Authorization: Token {TOKEN}" https://<URL>/api/feeds/search.json -d "q={q}"
 ```
 
 ```json
@@ -59,7 +59,7 @@ curl -G -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds/search.jso
 ## List
 
 ```sh
-curl -G -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds.json
+curl -G -H "Authorization: Token {TOKEN}" https://<URL>/api/feeds.json
 ```
 
 ```json
@@ -88,7 +88,7 @@ curl -G -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds.json
 ## Create
 
 ```sh
-curl -X POST -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds.json -d "url"="{URL}"
+curl -X POST -H "Authorization: Token {TOKEN}" https://<URL>/api/feeds.json -d "url"="{URL}"
 ```
 
 ```json
@@ -119,7 +119,7 @@ curl -X POST -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds.json 
 ## Show
 
 ```sh
-curl -G -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds/{id}.json
+curl -G -H "Authorization: Token {TOKEN}" https://<URL>/api/feeds/{id}.json
 ```
 
 ```json
@@ -146,7 +146,7 @@ curl -G -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds/{id}.json
 ## Update
 
 ```sh
-curl -X PATCH -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds/{id}.json
+curl -X PATCH -H "Authorization: Token {TOKEN}" https://<URL>/api/feeds/{id}.json
 ```
 
 ```json
@@ -177,7 +177,7 @@ curl -X PATCH -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds/{id}
 ## Tasks
 
 ```sh
-curl -G -H "Authorization: Token {TOKEN}" https://searq.org/api/feeds/{id}/tasks.json
+curl -G -H "Authorization: Token {TOKEN}" https://<URL>/api/feeds/{id}/tasks.json
 ```
 
 ```json
