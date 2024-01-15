@@ -12,7 +12,7 @@ The REST API reference documentation describes the HTTP method, path, and parame
 
 To make a request, first find the HTTP method and the path for the operation that you want to use. For example, the "Get feeds" operation uses the GET method and the /feeds path. For the full reference documentation for this operation, see 
 
-Prepend the base URL for the GitHub REST API, https://api.github.com, to the path to get the full URL: https://searq.org/api/feeds.
+Prepend the base URL for the GitHub REST API, https://api.github.com, to the path to get the full URL: https://<URL>/api/feeds.
 
 ## HTTP calls
 
@@ -22,7 +22,7 @@ Use the curl command to make your request. Pass your token in an Authorization h
 
 ```
 curl --request GET \
---url "https://searq.org/api/feeds.json" \
+--url "https://<URL>/api/feeds.json" \
 --header "Accept: application/json" \
 --header "Authorization: Token YOUR-TOKEN"
 ```
@@ -33,6 +33,6 @@ Requests that return multiple items will be paginated to 20 items by default. Yo
 
 ```sh
 Per-Page: 20
-Link <https://searq.org/api/search?q={q}&page=1>; rel="first", <https://searq.org/api/search?q={q}&page=24>; rel="last"
+Link <https://<URL>/api/search?q={q}&page=1>; rel="first", <https://<URL>/api/search?q={q}&page=24>; rel="last"
 Total: 464
 ```
