@@ -5,7 +5,7 @@ SearQ API uses OAuth 2.0 token for user authorization and API authentication. Ap
 ## Create
 
 ```sh
-curl -X POST https://searq.org/api/tokens
+curl -X POST https://<URL>/api/tokens
 ```
 
 ```json
@@ -24,7 +24,7 @@ curl -X POST https://searq.org/api/tokens
 ## Refresh
 
 ```sh
-curl -X POST -H "Authorization: Token fs7CBy2gf2Qjb33Jw8cPKxWMh9ikRV6itta6" https://searq.org/api/tokens/refresh
+curl -X POST -H "Authorization: Token fs7CBy2gf2Qjb33Jw8cPKxWMh9ikRV6itta6" https://<URL>/api/tokens/refresh
 ```
 
 ```json
